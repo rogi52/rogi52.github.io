@@ -83,7 +83,7 @@ a:hover { color: #111; background: var(--pink); }
 
 /* The splash sits just behind the end of the name, so the two read as one mark. */
 .site-name, .site-name-link { isolation: isolate; }
-.site-name-end { position: relative; white-space: nowrap; --splat: clamp(110px, 15vw, 190px); }
+.site-name-end { position: relative; white-space: nowrap; --splat: 2.5em; } /* grows and shrinks with the name */
 .splat {
   position: absolute; z-index: -1;
   right: calc(var(--splat) * -.72); top: calc(var(--splat) * -.3);
@@ -92,7 +92,7 @@ a:hover { color: #111; background: var(--pink); }
 }
 
 /* The name is the same size on every page (a heading on Home, a link elsewhere). */
-.site-name, .site-name-link { margin: 0; font-weight: 700; font-size: clamp(46px, 6.4vw, 76px); line-height: 1.1; }
+.site-name, .site-name-link { margin: 0; font-weight: 700; font-size: clamp(40px, 5vw, 56px); line-height: 1.1; }
 .site-name-link { display: inline-block; color: var(--fg); text-decoration: none; }
 
 .site-nav {
@@ -232,6 +232,8 @@ a:hover { color: #111; background: var(--pink); }
 @media (max-width: 600px) {
   .main { padding-left: 12px; padding-right: 12px; }
   .site-header { padding-left: 20px; padding-right: 20px; }
+  .site-name, .site-name-link { font-size: 36px; }      /* one line on a phone */
+  .splat { right: calc(var(--splat) * -.55); }           /* a little more over the name, so the splash stays on screen */
   .site-footer__inner { padding-left: calc(12px + var(--inset)); padding-right: calc(12px + var(--inset)); }
   .pub { padding-top: 18px; padding-bottom: 18px; }
   .pub__icon { top: 18px; }

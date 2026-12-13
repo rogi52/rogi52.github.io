@@ -28,7 +28,7 @@
 - 本文は Computer Modern（`font/cmun*.ttf`）。日本語は Noto Serif JP（`font/NotoSerifCJKjp-*.min.ttf`）。
 - 見出しは Google Fonts の Anton と Dela Gothic One。
 - 黒い帯の見出しに番号が付く：Home の 01 About・02 News、Publications 03、CV 04。
-- 文字の大きさは全ページ共通（本人の希望）。`style.css` の `:root` の `--text` 21px（本文・論文名・日付・年）、`--heading` 24px（JOURNAL PAPERS などと帯の番号）、`--band` 28px（黒い帯と Next page）。名前は全ページ 76px、フッターだけ 16px。帯のすぐ下の文や見出しは、帯から 40px あける。
+- 文字の大きさは全ページ共通（本人の希望）。`style.css` の `:root` の `--text` 21px（本文・論文名・日付・年）、`--heading` 24px（JOURNAL PAPERS などと帯の番号）、`--band` 28px（黒い帯と Next page）。名前は全ページ 56px（76px は大きすぎると本人。スマホでは 36px で1行に収め、血しぶきを少し名前に重ねて画面からはみ出さないようにしている）、フッターだけ 16px。帯のすぐ下の文や見出しは、帯から 40px あける。
 - ピンクの血しぶき（`_includes/splat.svg`）は、名前の最後の単語（Korogi）の右肩に付けている（本人の希望）。名前が2行に折り返すスマホでも、名前についていく。組み立ては `_includes/header.html`。
 - 左右の位置（本人の希望）：黒い帯、論文カード、Next page、区切り線は本文の列の幅いっぱい。線の付いた見出し（JOURNAL PAPERS などと国内発表の年）も列の端から始め、下のカードと左端をそろえる。それ以外の文字は、箱の中も外も、列の端から `--inset`（24px）の位置で始まる。新しい部品を足すときもこれに合わせる。
 - 本人は Home の本文を「小さく薄い」と感じていた。Computer Modern は線が細いので、`.site` に `-webkit-text-stroke: .3px` をかけて少し濃くしている。
