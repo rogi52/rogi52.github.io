@@ -1,0 +1,39 @@
+<footer class="site-footer">
+<div class="site-footer__inner">
+<span>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }}</span>
+<span class="site-footer__updated">Last updated: {{ site.last_updated }}</span>
+</div>
+</footer>
+<script>
+  /* The light / dark button: switch, remember, and keep the button's label right. */
+  (function () {
+    var root = document.documentElement;
+    var button = document.querySelector(".theme-toggle");
+    if (!button) return;
+    function update() {
+      var dark = root.getAttribute("data-theme") === "dark";
+      button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+      button.setAttribute("title", dark ? "Light mode" : "Dark mode");
+    }
+    update();
+    button.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      update();
+    });
+  })();
+</script>
+<script>
+  /* A link such as publications.html#C3 opens that paper's card. */
+  (function () {
+    function openTarget() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var el = id && document.getElementById(id);
+      var card = el && el.querySelector("details");
+      if (card) card.open = true;
+    }
+    openTarget();
+    window.addEventListener("hashchange", openTarget);
+  })();
+</script>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+<div class="site">
+{% include header.html %}
+<main class="main">
+{{ content }}
+{% if page.next %}
+<a class="next" href="{{ page.next.url }}">
+<span><span class="next__kicker">{{ page.next.kicker }}</span><span class="next__label">{{ page.next.label }}</span></span>
+<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12H44M34 3L45 12L34 21"></path></svg>
+</a>
+{% endif %}
+</main>
+{% include footer.html %}
+</div>
+</body>
+</html>

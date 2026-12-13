@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{% include page-band.html %}
+{% capture me %}<span class="me">{{ site.data.profile.me }}</span>{% endcapture %}
+{% for s in site.data.publications %}
+<h2 class="label{% if forloop.first %} label--first{% endif %}">{{ s.section }}</h2>
+<div class="pubs">
+{% for p in s.papers %}
+<article class="pub{% if s.style == 'plain' %} pub--plain{% endif %}" id="{{ p.id }}">
+{% comment %} Only a card with a description opens ([+]); the links are always shown. {% endcomment %}
+{% if p.description %}<details>
+<summary>
+<span class="pub__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12H20"></path><path class="ic-v" d="M12 4V20"></path></svg></span>
+{% endif %}<h3 class="pub__title">{{ p.title }}</h3>
+<span class="pub__meta">{{ p.authors | replace: site.data.profile.me, me }}. {{ p.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+{% if p.description %}</summary>
+<div class="pub__desc">
+{{ p.description | markdownify }}
+</div>
+</details>
+{% endif %}{% if p.links %}<p class="pub__links">{% for l in p.links %}[<a href="{{ l.url }}">{{ l.name }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+{% endif %}</article>
+{% endfor %}
+</div>
+{% endfor %}
+{% if site.data.talks %}
+{% capture me_ja %}<span class="me">{{ site.data.profile.me_ja }}</span>{% endcapture %}
+<h2 class="label" id="domestic">Domestic Conferences (in Japanese)</h2>
+{% for y in site.data.talks %}
+<h3 class="year{% if forloop.first %} year--first{% endif %}">{{ y.year }}</h3>
+<ol class="talks" lang="ja">
+{% for t in y.talks %}<li id="{{ t.id }}">{{ t.authors | replace: site.data.profile.me_ja, me_ja }}：<b>{{ t.title }}</b>，{{ t.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% for l in t.links %} [<a href="{{ l.url }}">{{ l.name }}</a>]{% endfor %}</li>
+{% endfor %}
+</ol>
+{% endfor %}
+{% endif %}
+{% assign note = content | strip %}{% if note != "" %}
+<div class="prose page-note">
+{{ content }}
+</div>
+{% endif %}

@@ -1,0 +1,64 @@
+# Publications page. Each section has a list of papers, newest first.
+# Domestic conferences (in Japanese) at the bottom of the page come from talks.yml.
+#
+#   id:          not shown; a link such as publications.html#C3 jumps to the card (and opens it if it has a description)
+#   title:       paper title (HTML such as IGD<sup>+</sup> is fine)
+#   authors:     your name (profile.yml "me") is underlined automatically
+#   venue:       Markdown (*italic*)
+#   description: Markdown; optional. Only a card with a description gets [+] and opens to show it
+#   links:       always shown under the authors (arXiv, DOI, ...)
+#
+# style: plain  -> dashed border without shadow (used for preprints)
+
+- section: Journal Papers
+  papers:
+    - id: J1
+      title: Speeding Up Local Search for the Indicator-Based Subset Selection Problem by a Candidate List Strategy
+      authors: K. Korogi and R. Tanabe
+      venue: "*IEEE TEVC*, 30(1): 156–170, 2026."
+      links:
+        - name: arXiv
+          url: https://arxiv.org/abs/2503.04224
+        - name: DOI
+          url: https://doi.org/10.1109/TEVC.2025.3538902
+        - name: supplement
+          url: https://raw.githubusercontent.com/rogi52/issp_ls_clist/main/tevc2025_issp_supp.pdf
+        - name: code
+          url: https://github.com/rogi52/issp_ls_clist
+
+- section: International Conference Papers
+  papers:
+    - id: C3
+      title: Dynamic Programming for the Indicator-based Subset Selection Problem with IGD, IGD<sup>+</sup>, R2, and NR2 in Bi-objective Optimization
+      authors: K. Korogi and R. Tanabe
+      venue: "In *Proceedings of the International Conference on Evolutionary Multi-Criterion Optimization (EMO 2027)*, to appear."
+
+    - id: C2
+      title: Benchmarking Stopping Criteria for Evolutionary Multiobjective Optimization under the Selected Subset Scenario
+      authors: K. Korogi and R. Tanabe
+      venue: "In *Proceedings of the International Conference on Evolutionary Multi-Criterion Optimization (EMO 2027)*, to appear."
+
+    - id: C1
+      title: Analyzing the Landscape of the Indicator-based Subset Selection Problem
+      authors: K. Korogi and R. Tanabe
+      venue: "In *Proceedings of the Genetic and Evolutionary Computation Conference (GECCO 2025)*, pp. 590–599, 2025."
+      links:
+        - name: arXiv
+          url: https://arxiv.org/abs/2504.08282
+        - name: DOI
+          url: https://doi.org/10.1145/3712256.3726381
+        - name: slides
+          url: pdf/gecco2025-slide.pdf
+        - name: supplement
+          url: pdf/gecco2025_issp_land_analysis_supplement.pdf
+
+- section: Preprints
+  style: plain
+  papers:
+    - id: P1
+      title: Near-Linear Preprocessing for Range Weighted Longest Increasing Subsequence Queries
+      authors: K. Korogi
+      venue: "arXiv:2610.20983, 2026."
+      links:
+        - name: arXiv
+          url: https://arxiv.org/abs/2610.20983

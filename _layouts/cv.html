@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% include page-band.html %}
+<h2 class="label label--first">Education</h2>
+<ol class="timeline">
+{% for e in site.data.cv.education %}<li><p class="timeline__dates">{{ e.dates }}</p><p class="timeline__text">{{ e.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p></li>
+{% endfor %}
+</ol>
+<h2 class="label">Fellowships</h2>
+<dl class="info info--dates">
+{% for f in site.data.cv.fellowships %}<div><dt>{{ f.dates }}</dt><dd>{{ f.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>
+{% endfor %}
+</dl>
+{{ content }}

@@ -1,0 +1,244 @@
+/* ------------------------------------------------------------------
+   Fonts: Computer Modern (CMU) for text, Noto Serif CJK for Japanese,
+   Anton and Dela Gothic One (Google Fonts) for labels and headings.
+------------------------------------------------------------------- */
+@font-face { font-family: "CMU Serif"; src: url("../../font/cmunrm.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "CMU Serif"; src: url("../../font/cmunti.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "CMU Serif"; src: url("../../font/cmunbx.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "CMU Serif"; src: url("../../font/cmunbi.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "JA Serif"; src: url("../../font/NotoSerifCJKjp-Regular.min.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "JA Serif"; src: url("../../font/NotoSerifCJKjp-Bold.min.ttf") format("truetype"); font-weight: 700; }
+
+/* ------------------------------------------------------------------
+   Colours. Light is the default; [data-theme="dark"] is set by the
+   button in the menu and remembered.
+------------------------------------------------------------------- */
+:root {
+  /* Type scale, the same on every page */
+  --text: 21px;     /* all reading text, paper titles, dates and years */
+  --heading: 24px;  /* JOURNAL PAPERS, EDUCATION, ... and the band numbers */
+  --band: 28px;     /* the black bands (01 About) and the Next page link */
+  /* Boxes (bands, paper cards, Next page), rules and the headings with a rule
+     (JOURNAL PAPERS, the years) start at the column's edge;
+     all other text, inside boxes or not, starts --inset from it. */
+  --inset: 24px;
+  --pink: #FF008D;
+  --bg: #fff;
+  --fg: #111;
+  --link: #C4006C;
+  --line: #d6d6d6;
+  --band-bg: #111;
+  --band-fg: #fff;
+  --panel: #f4f4f4;
+  --footer-bg: #111;
+  --footer-fg: #fff;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #111;
+  --fg: #f2f2f2;
+  --link: #FF008D;
+  --line: #3d3d3d;
+  --band-bg: #f2f2f2;
+  --band-fg: #111;
+  --panel: #262626;
+  --footer-bg: #000;
+  --footer-fg: #f2f2f2;
+  color-scheme: dark;
+}
+
+/* ------------------------------------------------------------------
+   Page
+------------------------------------------------------------------- */
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); }
+
+.site {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "CMU Serif", "JA Serif", serif;
+  font-size: var(--text);
+  line-height: 1.65;
+  -webkit-text-stroke: .3px currentColor; /* Computer Modern is thin on screens; this darkens it a little */
+  overflow: hidden;
+}
+
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: #111; background: var(--pink); }
+
+.main { max-width: 860px; margin: 0 auto; padding: 8px 32px 88px; }
+
+.prose { padding-left: var(--inset); padding-right: var(--inset); }
+.prose p { margin: 0; }
+.band + .prose { padding-top: 12px; } /* the same room under the band as the first News item */
+.prose p + p { margin-top: 14px; }
+.page-note { margin-top: 44px; }
+
+/* ------------------------------------------------------------------
+   Header: name, menu, light/dark button, pink splash
+------------------------------------------------------------------- */
+.site-header { position: relative; padding: 76px 32px 44px; text-align: center; }
+.site-header__inner { position: relative; }
+
+/* The splash sits just behind the end of the name, so the two read as one mark. */
+.site-name, .site-name-link { isolation: isolate; }
+.site-name-end { position: relative; white-space: nowrap; --splat: clamp(110px, 15vw, 190px); }
+.splat {
+  position: absolute; z-index: -1;
+  right: calc(var(--splat) * -.72); top: calc(var(--splat) * -.3);
+  width: var(--splat); height: var(--splat);
+  transform: rotate(-12deg); fill: var(--pink);
+}
+
+/* The name is the same size on every page (a heading on Home, a link elsewhere). */
+.site-name, .site-name-link { margin: 0; font-weight: 700; font-size: clamp(46px, 6.4vw, 76px); line-height: 1.1; }
+.site-name-link { display: inline-block; color: var(--fg); text-decoration: none; }
+
+.site-nav {
+  margin-top: 22px; display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
+  gap: 4px 14px; font-variant: small-caps; font-size: var(--text); letter-spacing: .06em;
+}
+.site-nav a { color: var(--fg); padding: 8px 12px; }
+.site-nav a[aria-current="page"] { color: #111; text-decoration: none; background: var(--pink); }
+
+.theme-toggle {
+  width: 44px; height: 44px; box-sizing: border-box; margin-left: 4px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 2px solid var(--fg); background: transparent; color: var(--fg); cursor: pointer;
+}
+@media (hover: hover) {
+  .theme-toggle:hover { background: var(--pink); border-color: var(--pink); color: #111; }
+}
+.theme-toggle:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.theme-toggle svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .icon-moon { fill: currentColor; stroke: none; }
+.theme-toggle .icon-sun { display: none; }
+[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+
+.site-rule { height: 5px; background: var(--pink); border-top: 5px solid var(--fg); }
+
+/* ------------------------------------------------------------------
+   Section bands and labels
+------------------------------------------------------------------- */
+.band {
+  margin: 80px 0 28px; background: var(--band-bg); color: var(--band-fg);
+  padding: 12px var(--inset); box-shadow: 8px 8px 0 var(--pink);
+  display: flex; align-items: baseline; gap: 8px 20px; flex-wrap: wrap;
+}
+.band--first { margin-top: 64px; }
+.band__num { font-family: "Anton", sans-serif; font-size: var(--heading); line-height: 1; color: var(--pink); }
+.band__title { margin: 0; font-family: "Dela Gothic One", sans-serif; font-weight: 400; font-size: var(--band); line-height: 1.3; }
+
+
+.label {
+  margin: 52px 0 22px; display: flex; align-items: center; gap: 14px; /* starts at the column's edge, like the cards below it */
+  font-family: "Anton", sans-serif; font-weight: 400; font-size: var(--heading); line-height: 1.3; letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.label::after { content: ""; flex: 1 1 auto; height: 3px; background: var(--fg); }
+.label--first { margin-top: 40px; } /* right under a band: the same room as the About text */
+
+/* ------------------------------------------------------------------
+   Home: details list, news
+------------------------------------------------------------------- */
+
+.info { margin: 36px 0 0; }
+.info > div { display: flex; flex-wrap: wrap; gap: 2px 20px; padding: 10px var(--inset); border-top: 1px solid var(--line); }
+.info > div:last-child { border-bottom: 1px solid var(--line); }
+.info dt { flex: 0 0 128px; font-variant: small-caps; font-weight: 700; letter-spacing: .04em; }
+.info dd { margin: 0; flex: 1 1 400px; min-width: 0; }
+.info--dates { margin: 0; }
+.info--dates dt { flex-basis: 200px; font-family: "Anton", sans-serif; font-size: var(--text); letter-spacing: .04em; font-weight: 400; font-variant: normal; }
+
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { display: flex; flex-wrap: wrap; gap: 2px 20px; padding: 12px var(--inset); border-bottom: 1px solid var(--line); }
+.news__date { flex: 0 0 128px; font-family: "Anton", sans-serif; font-size: var(--text); color: var(--link); line-height: 1.6; }
+.news__text { flex: 1 1 400px; min-width: 0; }
+
+/* ------------------------------------------------------------------
+   Publications: cards that open to show the description
+------------------------------------------------------------------- */
+.pubs { display: flex; flex-direction: column; gap: 34px; }
+.pub { position: relative; border: 3px solid var(--fg); box-shadow: 8px 8px 0 var(--pink); padding: 22px calc(var(--inset) - 3px); } /* 3px border + padding = --inset */
+.pub--plain { border-style: dashed; box-shadow: none; }
+.pub__title { margin: 0; font-size: var(--text); line-height: 1.5; font-weight: 700; }
+.pub__meta { display: block; margin-top: 8px; }
+.pub__links { margin: 10px 0 0; }
+
+.pub summary { display: block; padding-right: 48px; list-style: none; cursor: pointer; }
+.pub summary::-webkit-details-marker { display: none; }
+.pub summary:focus-visible { outline: 3px solid var(--pink); outline-offset: 6px; }
+.pub__icon {
+  position: absolute; right: calc(var(--inset) - 3px); top: 20px; width: 34px; height: 34px; box-sizing: border-box;
+  border: 3px solid var(--fg); background: var(--bg);
+  display: flex; align-items: center; justify-content: center;
+}
+.pub__icon svg { width: 18px; height: 18px; fill: none; stroke: var(--fg); stroke-width: 3.5; }
+.pub details[open] .ic-v { display: none; }
+.pub__desc { margin-top: 16px; padding: 16px 20px; background: var(--panel); }
+.pub__desc p { margin: 0; }
+.pub__desc p + p { margin-top: 10px; }
+
+.me {
+  font-weight: 700; text-decoration: underline; text-decoration-color: var(--pink);
+  text-decoration-thickness: 3px; text-underline-offset: 4px;
+}
+
+/* ------------------------------------------------------------------
+   Publications: domestic conferences (in Japanese)
+------------------------------------------------------------------- */
+.year { margin: 36px 0 12px; font-family: "Anton", sans-serif; font-weight: 400; font-size: var(--text); line-height: 1.3; letter-spacing: .04em; color: var(--fg); }
+.year--first { margin-top: 0; }
+.talks { list-style: none; margin: 0; padding: 18px 0 0; display: flex; flex-direction: column; gap: 16px; border-top: 3px solid var(--fg); }
+.talks li { padding: 0 var(--inset); }
+
+/* ------------------------------------------------------------------
+   CV
+------------------------------------------------------------------- */
+.timeline { list-style: none; margin: 0; padding: 4px 0 0; border-left: 5px solid var(--fg); }
+.timeline li { position: relative; padding: 0 var(--inset) 28px calc(var(--inset) - 5px); } /* the 5px line is the column's edge */
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  content: ""; position: absolute; left: -15px; top: 6px; width: 18px; height: 18px;
+  background: var(--pink); border: 3px solid #111;
+}
+.timeline__dates { margin: 0; font-family: "Anton", sans-serif; font-size: var(--text); letter-spacing: .04em; }
+.timeline__text { margin: 2px 0 0; }
+
+/* ------------------------------------------------------------------
+   Next page link and footer
+------------------------------------------------------------------- */
+.next {
+  margin-top: 88px; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 18px var(--inset); background: var(--pink); color: #111; text-decoration: none;
+}
+.next__kicker { display: block; }
+.next__label { display: block; font-family: "Dela Gothic One", sans-serif; font-size: var(--band); line-height: 1.3; }
+.next svg { flex: 0 0 auto; width: 48px; height: 24px; fill: none; stroke: #111; stroke-width: 3.5; stroke-linecap: square; }
+
+.site-footer { background: var(--footer-bg); color: var(--footer-fg); border-top: 6px solid var(--pink); }
+.site-footer__inner {
+  /* the same text column as the page above */
+  max-width: calc(860px - 2 * var(--inset)); margin: 0 auto; padding: 24px calc(32px + var(--inset));
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 16px;
+}
+.site-footer__updated { color: #bdbdbd; }
+
+/* ------------------------------------------------------------------
+   Phones: a little less padding so text has room
+------------------------------------------------------------------- */
+@media (max-width: 600px) {
+  .main { padding-left: 12px; padding-right: 12px; }
+  .site-header { padding-left: 20px; padding-right: 20px; }
+  .site-footer__inner { padding-left: calc(12px + var(--inset)); padding-right: calc(12px + var(--inset)); }
+  .pub { padding-top: 18px; padding-bottom: 18px; }
+  .pub__icon { top: 18px; }
+  .pub__desc { padding: 14px 14px; }
+}
+
+/* A paper or talk opened from a link (publications.html#C3) */
+.pub, .talks li { scroll-margin-top: 32px; }
+.pub:target, .talks li:target { outline: 3px solid var(--pink); outline-offset: 8px; }
+.talks li:target { outline-offset: -3px; } /* inside the column, where the card borders are */

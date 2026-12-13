@@ -1,0 +1,5 @@
+<dl class="info">
+<div><dt>Affiliation</dt><dd>{{ site.data.profile.affiliation }}</dd></div>
+<div><dt>Email</dt><dd>{% for e in site.data.profile.emails %}{{ e }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd></div>
+<div><dt>Links</dt><dd>{% for l in site.data.profile.links %}[<a href="{{ l.url }}">{{ l.name }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}</dd></div>
+</dl>

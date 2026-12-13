@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% include band.html num="01" title="About" first="yes" %}
+<div class="prose">
+{{ content }}
+</div>
+{% include contact.html %}
+{% include band.html num="02" title="News" %}
+<ul class="news">
+{% for n in site.data.news limit: site.news_on_home %}<li><span class="news__date">{{ n.date }}</span><span class="news__text">{{ n.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>
+{% endfor %}
+</ul>

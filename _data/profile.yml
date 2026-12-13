@@ -1,0 +1,19 @@
+# Basic information shown on every page.
+
+name: Keisuke Korogi
+
+# Your name as written in author lists; it is underlined in pink
+me: K. Korogi
+me_ja: 興呂木啓祐
+
+affiliation: Graduate School of Environment and Information Sciences, Yokohama National University, Yokohama, Japan
+
+emails:
+  - keisuke.korogi.52 [at] gmail.com
+  - korogi-keisuke-hv [at] ynu.jp
+
+links:
+  - name: ORCID
+    url: https://orcid.org/0009-0003-4941-1038
+  - name: GitHub
+    url: https://github.com/rogi52

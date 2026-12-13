@@ -1,2 +1,19 @@
+title: Keisuke Korogi
+url: https://rogi52.github.io
+
+# Google Analytics (leave empty to turn it off)
+google_analytics: G-N5JDZ11C0J
+
+# Shown in the footer
+last_updated: Dec. 2026
+
+# How many news items the Home page shows (newest first)
+news_on_home: 20
+
 plugins:
   - jekyll-sitemap
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - .DS_Store

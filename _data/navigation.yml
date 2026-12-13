@@ -1,0 +1,11 @@
+# The menu under your name. "id" must match "nav" in each page's front matter.
+
+- id: home
+  title: Home
+  url: index.html
+- id: publications
+  title: Publications
+  url: publications.html
+- id: cv
+  title: CV
+  url: cv.html

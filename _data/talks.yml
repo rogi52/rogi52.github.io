@@ -1,0 +1,52 @@
+# "Domestic Conferences (in Japanese)" at the bottom of the Publications page.
+# Grouped by year, newest first.
+#
+#   id:      表示されない。publications.html#T8 のようなリンクでその発表に飛べる
+#   authors: 「興呂木啓祐」(profile.yml の me_ja) は自動で下線になります
+#   title:   太字で表示
+#   venue:   Markdown。リンクは [FAN2026](https://...) のように書けます
+#   links:   末尾に [名前] のリンクを付けたいとき
+
+- year: 2026
+  talks:
+    - id: T8
+      authors: 興呂木啓祐，田邊遼司
+      title: 指標に基づく部分集合選択問題に対する multi-fidelity search の検討
+      venue: 進化計算シンポジウム2026，愛知県名古屋市，2026年12月．
+    - id: T7
+      authors: 興呂木啓祐，田邊遼司
+      title: 無限アーカイブから選択した部分解集合に基づく進化型多目的最適化アルゴリズムの停止条件
+      venue: 第34回インテリジェント・システム・シンポジウム（[FAN2026](https://sites.google.com/view/fan2026/)），福知山公立大学，2026年9月．
+
+- year: 2025
+  talks:
+    - id: T6
+      authors: 興呂木啓祐，田邊遼司
+      title: Wrapper特徴量選択における低計算コストなベンチマーク問題
+      venue: 進化計算シンポジウム2025，富山県射水市，2025年12月．
+    - id: T5
+      authors: 興呂木啓祐，田邊遼司
+      title: 2目的最適化におけるIGD, IGD<sup>+</sup>, R2, NR2を用いた指標に基づく部分集合選択問題に対する動的計画法
+      venue: 第28回進化計算学会研究会，大阪工業大学，2025年8月（原稿なし発表）．
+    - id: T4
+      authors: 興呂木啓祐，田邊遼司
+      title: 2目的最適化におけるIGD, IGD<sup>+</sup>, R2, NR2を用いた指標に基づく部分集合選択問題に対する動的計画法
+      venue: 2025年度人工知能学会全国大会（第39回），4P2-OS-17b-04，大阪，2025年5月．
+      links:
+        - name: J-STAGE
+          url: https://www.jstage.jst.go.jp/article/pjsai/JSAI2025/0/JSAI2025_4P2OS17b04/_article/-char/ja
+    - id: T3
+      authors: 北村憲志，田邊遼司，興呂木啓祐
+      title: 選好に基づく進化型多目的最適化のためのHypervolume指標
+      venue: 第27回進化計算学会研究会，東京科学大学，2025年3月．
+
+- year: 2022
+  talks:
+    - id: T2
+      authors: 興呂木啓祐，田邊遼司
+      title: Indicator-based Subset Selection Problem に対する局所探索の2段階候補リスト戦略による高速化
+      venue: 進化計算シンポジウム2022，北海道大学，2022年12月．
+    - id: T1
+      authors: 興呂木啓祐，田邊遼司
+      title: Indicator-based Subset Selection Problem に対する局所探索の候補リスト戦略による高速化
+      venue: 第21回進化計算学会研究会，オンライン，2022年3月．
