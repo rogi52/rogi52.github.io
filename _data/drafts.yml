@@ -1,0 +1,42 @@
+# "AI-Generated Drafts" on the Publications page, right after Preprints.
+# The drafts live in the GitHub repository rogi52/math; GitHub Pages serves the PDFs.
+# They are shown as a compact list, apart from the peer-reviewed paper cards.
+#
+#   intro:    text at the top of the section (from the repository's README)
+#   github:   link to the repository
+#   pdf_base: where GitHub Pages serves the PDFs (ends with /)
+#   drafts:   in the order of the README
+#     title:  the title as printed in the PDF (HTML such as <sup> and <i> is fine)
+#     file:   PDF file name in the repository; also the anchor (publications.html#primality)
+#     note:   optional, Markdown, shown under the title
+
+section: AI-Generated Drafts
+intro: "I am sharing these drafts as I work through the proofs and look for ways to simplify them."
+github: https://github.com/rogi52/math
+pdf_base: https://rogi52.github.io/math/
+
+drafts:
+  - title: "0–1 Knapsack in <i>n</i>Δ<sup>1+<i>o</i>(1)</sup> Time"
+    file: knapsack-max-weight.pdf
+
+  - title: "Faster Knapsack via Packed Local Ranks"
+    file: knapsack-packed.pdf
+
+  - title: "Longest Increasing Subsequence and String Alignment in Polynomial Time and Sublinear Space"
+    file: lis-lcs-space.pdf
+
+  - title: "Almost-Logarithmic Deterministic Space for ReachFewL"
+    file: reachfewl-almost-log.pdf
+
+  - title: "ReachFewL = L"
+    file: reachfewl_equals_l.pdf
+
+  - title: "Randomized Sorting of <i>X</i> + <i>Y</i> in Expected Quadratic Time"
+    file: xy_quadratic_randomized.pdf
+
+  - title: "Deterministic Sorting of <i>X</i> + <i>Y</i> in Quadratic Time on the Real RAM"
+    file: xy-sorting.pdf
+
+  - title: "Deterministic Primality Testing in Near-Cubic Time"
+    file: primality.pdf
+    note: "[Chaoyang Qin and Xiaoming Sun (arXiv:2612.17054)](https://arxiv.org/abs/2612.17054) give a related near-cubic deterministic primality test. I developed the algorithm in this draft independently. I am still comparing the two approaches in detail."

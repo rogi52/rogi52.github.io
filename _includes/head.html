@@ -1,7 +1,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.nav == "home" %}{{ site.data.profile.name }}{% else %}{{ page.title }} — {{ site.data.profile.name }}{% endif %}</title>
-<script>
+{% if page.description %}<meta name="description" content="{{ page.description | strip_html | escape }}">
+{% endif %}<script>
   /* Pick the theme before the page is drawn: the saved choice, else light. */
   (function () {
     var theme = "light";

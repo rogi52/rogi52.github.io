@@ -24,6 +24,26 @@ layout: default
 {% endfor %}
 </div>
 {% endfor %}
+{% if site.data.drafts %}
+{% comment %} AI-generated drafts: right after Preprints (the last section above), a compact list apart from the peer-reviewed cards. {% endcomment %}
+{% assign dr = site.data.drafts %}
+<h2 class="label" id="drafts">{{ dr.section }}</h2>
+<div class="prose drafts__intro">
+{{ dr.intro | markdownify | replace: "</p>", "" | strip }} [<a href="{{ dr.github }}">GitHub</a>]</p>
+</div>
+<ul class="drafts">
+{% for d in dr.drafts %}{% assign name = d.title | replace: "<sup>", "^(" | replace: "</sup>", ")" | strip_html %}<li id="{{ d.file | remove: '.pdf' }}">
+<div class="drafts__row"><h3 class="drafts__title">{{ d.title }}</h3><span class="drafts__pdf">[<a href="{{ dr.pdf_base }}{{ d.file }}" type="application/pdf" aria-label="PDF: {{ name | escape }}">PDF</a>]</span></div>
+{% if d.note %}<p class="drafts__note">{{ d.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+{% endif %}</li>
+{% endfor %}</ul>
+{% comment %} For search engines: each draft as a ScholarlyArticle with its title and PDF. {% endcomment %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ItemList", "name": {{ dr.section | jsonify }}, "itemListElement": [{% for d in dr.drafts %}{% assign name = d.title | replace: "<sup>", "^(" | replace: "</sup>", ")" | strip_html %}
+  {"@type": "ListItem", "position": {{ forloop.index }}, "item": {"@type": "ScholarlyArticle", "name": {{ name | jsonify }}, "url": {{ dr.pdf_base | append: d.file | jsonify }}, "encodingFormat": "application/pdf", "creativeWorkStatus": "Draft", "author": {"@type": "Person", "name": {{ site.data.profile.name | jsonify }}}}}{% unless forloop.last %},{% endunless %}{% endfor %}
+]}
+</script>
+{% endif %}
 {% if site.data.talks %}
 {% capture me_ja %}<span class="me">{{ site.data.profile.me_ja }}</span>{% endcapture %}
 <h2 class="label" id="domestic">Domestic Conferences (in Japanese)</h2>
