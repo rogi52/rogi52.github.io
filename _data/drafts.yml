@@ -16,6 +16,9 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "An <i>O</i>(log<sup>5/3</sup> <i>n</i>)-Space Algorithm for Directed Reachability in Minor-Free Graphs"
+    file: directed-reachability.pdf
+
   - title: "Average-Case Lower Bounds for Near-Linear-Width Branching Programs in NEXP"
     file: average-case-bp.pdf
     note: "Theorem 1.1 was formally verified in Lean 4. [Proof and source code](https://github.com/rogi52/average-case-bp)"
