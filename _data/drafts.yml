@@ -16,6 +16,10 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "Average-Case Lower Bounds for Near-Linear-Width Branching Programs in NEXP"
+    file: average-case-bp.pdf
+    note: "Theorem 1.1 was formally verified in Lean 4. [Proof and source code](https://github.com/rogi52/average-case-bp)"
+
   - title: "0–1 Knapsack in <i>n</i>Δ<sup>1+<i>o</i>(1)</sup> Time"
     file: knapsack-max-weight.pdf
 
