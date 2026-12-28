@@ -4,6 +4,9 @@
 # Link to official pages: the conference site, the DOI, or arXiv.
 
 - date: "2026.12"
+  text: "New [working draft on near-logarithmic space for directed reachability in minor-free graphs](/publications.html#directed-reachability-nearlog)."
+
+- date: "2026.12"
   text: "New [working draft on exact hypervolume in four dimensions](/publications.html#hv4), with [C++20 code and benchmarks](https://github.com/rogi52/hv-4d-nlogn)."
 
 - date: "2026.12"

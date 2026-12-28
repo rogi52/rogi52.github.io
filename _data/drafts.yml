@@ -16,6 +16,9 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "Near-Logarithmic Space for Directed Reachability in Minor-Free Graphs"
+    file: directed-reachability-nearlog.pdf
+
   - title: "Exact Hypervolume in Four Dimensions in Optimal Deterministic Time"
     file: hv4.pdf
     note: "[C++20 implementation and benchmarks](https://github.com/rogi52/hv-4d-nlogn)"
@@ -25,6 +28,7 @@ drafts:
 
   - title: "An <i>O</i>(log<sup>5/3</sup> <i>n</i>)-Space Algorithm for Directed Reachability in Minor-Free Graphs"
     file: directed-reachability.pdf
+    note: "See also the [later draft with a near-logarithmic space bound](#directed-reachability-nearlog)."
 
   - title: "Average-Case Lower Bounds for Near-Linear-Width Branching Programs in NEXP"
     file: average-case-bp.pdf
