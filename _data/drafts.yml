@@ -16,6 +16,9 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "Exact Hypervolume in Four Dimensions in Optimal Deterministic Time"
+    file: hv4.pdf
+
   - title: "Sorting <i>X</i> + <i>Y</i> in Expected Quadratic Time Using Only Pair-Sum Comparisons"
     file: xy-pair-sum-sorting.pdf
 
