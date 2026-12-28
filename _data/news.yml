@@ -4,6 +4,9 @@
 # Link to official pages: the conference site, the DOI, or arXiv.
 
 - date: "2026.12"
+  text: "New [working draft on sorting X + Y using only pair-sum comparisons](/publications.html#xy-pair-sum-sorting)."
+
+- date: "2026.12"
   text: "New [working draft on directed reachability in minor-free graphs](/publications.html#directed-reachability)."
 
 - date: "2026.12"

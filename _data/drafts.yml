@@ -16,6 +16,9 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "Sorting <i>X</i> + <i>Y</i> in Expected Quadratic Time Using Only Pair-Sum Comparisons"
+    file: xy-pair-sum-sorting.pdf
+
   - title: "An <i>O</i>(log<sup>5/3</sup> <i>n</i>)-Space Algorithm for Directed Reachability in Minor-Free Graphs"
     file: directed-reachability.pdf
 
@@ -40,6 +43,7 @@ drafts:
 
   - title: "Randomized Sorting of <i>X</i> + <i>Y</i> in Expected Quadratic Time"
     file: xy_quadratic_randomized.pdf
+    note: "See also the [later draft using only pair-sum comparisons](#xy-pair-sum-sorting)."
 
   - title: "Deterministic Sorting of <i>X</i> + <i>Y</i> in Quadratic Time on the Real RAM"
     file: xy-sorting.pdf
