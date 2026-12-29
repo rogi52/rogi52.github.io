@@ -16,6 +16,10 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "NP-Hardness of the Minimum Circuit Size Problem from Two Circuit Lower Bounds"
+    file: mcsp-two-lower-bounds.pdf
+    note: "A deterministic quasipolynomial-time reduction from SAT to MCSP under two circuit lower bounds. [LaTeX source and checks](https://github.com/rogi52/math/raw/refs/heads/main/mcsp-two-lower-bounds-source.zip)"
+
   - title: "Near-Logarithmic Space for Directed Reachability in Minor-Free Graphs"
     file: directed-reachability-nearlog.pdf
     note: "Theorem 1.1 was formally verified in Lean 4. [Proof and source code](https://github.com/rogi52/directed-reachability-nearlog)"
