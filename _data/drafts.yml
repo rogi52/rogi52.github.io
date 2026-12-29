@@ -18,6 +18,7 @@ pdf_base: https://rogi52.github.io/math/
 drafts:
   - title: "Near-Logarithmic Space for Directed Reachability in Minor-Free Graphs"
     file: directed-reachability-nearlog.pdf
+    note: "Theorem 1.1 was formally verified in Lean 4. [Proof and source code](https://github.com/rogi52/directed-reachability-nearlog)"
 
   - title: "Exact Hypervolume in Four Dimensions in Optimal Deterministic Time"
     file: hv4.pdf
