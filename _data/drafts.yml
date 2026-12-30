@@ -18,7 +18,7 @@ pdf_base: https://rogi52.github.io/math/
 drafts:
   - title: "NP-Hardness of the Minimum Circuit Size Problem from Two Circuit Lower Bounds"
     file: mcsp-two-lower-bounds.pdf
-    note: "A deterministic quasipolynomial-time reduction from SAT to MCSP under two circuit lower bounds. [LaTeX source and checks](https://github.com/rogi52/math/raw/refs/heads/main/mcsp-two-lower-bounds-source.zip)"
+    note: "Under two circuit lower bounds, Theorem 1.1 gives a deterministic quasipolynomial-time nonadaptive AND reduction from SAT to MCSP. [Lean 4 proof by ChatGPT](https://github.com/rogi52/mcsp-two-lower-bounds) · [LaTeX source and checks](https://github.com/rogi52/math/raw/refs/heads/main/mcsp-two-lower-bounds-source.zip)"
 
   - title: "Near-Logarithmic Space for Directed Reachability in Minor-Free Graphs"
     file: directed-reachability-nearlog.pdf
