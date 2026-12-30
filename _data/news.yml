@@ -4,6 +4,9 @@
 # Link to official pages: the conference site, the DOI, or arXiv.
 
 - date: "2026.12"
+  text: "New [working draft on directed reachability in minor-free graphs in deterministic logspace](/publications.html#minor-free-reachability)."
+
+- date: "2026.12"
   text: "New [working draft on the NP-hardness of MCSP under two circuit lower bounds](/publications.html#mcsp-two-lower-bounds), with a [Lean 4 proof of Theorem 1.1](https://github.com/rogi52/mcsp-two-lower-bounds)."
 
 - date: "2026.12"
