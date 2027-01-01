@@ -16,6 +16,10 @@ github: https://github.com/rogi52/math
 pdf_base: https://rogi52.github.io/math/
 
 drafts:
+  - title: "Deterministic Sorting of <i>X</i> + <i>Y</i> in <i>O</i>(<i>n</i><sup>2</sup> log log <i>n</i>) Time Using Only Pair-Sum Comparisons"
+    file: xy-deterministic-pair-sums.pdf
+    note: "For two lists of arbitrary real numbers, the algorithm sorts all indexed pairs using only comparisons of their sums. The time bound is deterministic and worst-case. [LaTeX source](https://github.com/rogi52/math/raw/refs/heads/main/xy-deterministic-pair-sums-source.zip) · [Earlier randomized draft](#xy-pair-sum-sorting)"
+
   - title: "Directed Reachability in Minor-Free Graphs Is in Deterministic Logspace"
     file: minor-free-reachability.pdf
     note: "Proposed deterministic logspace algorithm for each fixed excluded minor, including the planar case. No embedding or decomposition is supplied. [LaTeX source](https://github.com/rogi52/math/raw/refs/heads/main/minor-free-reachability-source.zip) · [Lean 4 proof of the planar case (Theorem 1.2) by ChatGPT](https://github.com/rogi52/directed-planar-reachability)"
