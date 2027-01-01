@@ -57,6 +57,7 @@ drafts:
 
   - title: "ReachFewL = L"
     file: reachfewl_equals_l.pdf
+    note: "[Lean 4 proof of Theorem 1.1 by ChatGPT](https://github.com/rogi52/reachfewl-equals-l)"
 
   - title: "Randomized Sorting of <i>X</i> + <i>Y</i> in Expected Quadratic Time"
     file: xy_quadratic_randomized.pdf
