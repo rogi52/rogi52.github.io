@@ -22,7 +22,7 @@ drafts:
 
   - title: "Directed Reachability in Minor-Free Graphs Is in Deterministic Logspace"
     file: minor-free-reachability.pdf
-    note: "Proposed deterministic logspace algorithm for each fixed excluded minor, including the planar case. No embedding or decomposition is supplied. [LaTeX source](https://github.com/rogi52/math/raw/refs/heads/main/minor-free-reachability-source.zip) · [Lean 4 proof of the planar case (Theorem 1.2) by ChatGPT](https://github.com/rogi52/directed-planar-reachability)"
+    note: "Working draft (written by ChatGPT). The decision procedure needs no embedding or decomposition as input. [LaTeX source](https://github.com/rogi52/math/raw/refs/heads/main/minor-free-reachability-source.zip) · [Supplement to §17.4](https://github.com/rogi52/directed-minor-free-reachability/blob/main/supplement/README.md) · Lean 4 proofs by ChatGPT for [each fixed excluded minor (Theorem 1.1)](https://github.com/rogi52/directed-minor-free-reachability) and [the planar case (Theorem 1.2)](https://github.com/rogi52/directed-planar-reachability)"
 
   - title: "NP-Hardness of the Minimum Circuit Size Problem from Two Circuit Lower Bounds"
     file: mcsp-two-lower-bounds.pdf
